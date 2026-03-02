@@ -49,3 +49,9 @@ def test_llm_payload_batch(command, expected_payload):
 
     # 2. 终极断言：直接比对两个 JSON 字典是否完全一致！
     assert actual_payload == expected_payload, f"🚨 解析失败！指令【{command}】的输出不符合预期。"
+
+# ==========================================
+# 下一阶段新需求准备
+# ==========================================
+def test_yolov11_detection():
+    print("🚨 正在开发中：准备接入 YOLOv11 盘点检测与条码识别相关的自动化测试！")
